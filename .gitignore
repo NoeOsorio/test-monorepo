@@ -28,3 +28,8 @@ backend/.env.local
 # Logs
 *.log
 
+# Environment files
+.env
+.env.*
+!.env.example
+!.env.sample
